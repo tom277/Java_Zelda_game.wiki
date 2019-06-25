@@ -8,7 +8,7 @@ Legend of Papyrus is a game created by Tomas Antunes and Alex Monk for the Comps
 
 The following pages document the features, implementation, architecture, and development issues of the game.
 
-[System Features](https://github.com/uoa-cs302/2019-Java-Group14/wiki/System-Features)
+[System Features](https://github.com/tom277/Java_Zelda_game/wiki/System-Features)
 
 [System Implementation](https://github.com/uoa-cs302/2019-Java-Group14/wiki/System-Implementation)
 
