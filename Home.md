@@ -14,7 +14,7 @@ The following pages document the features, implementation, architecture, and dev
 
 [Software Architecture](https://github.com/tom277/Java_Zelda_game/wiki/Software-Architecture)
 
-[Issues During Development](https://github.com/uoa-cs302/2019-Java-Group14/wiki/Issues-During-Development)
+[Issues During Development](https://github.com/tom277/Java_Zelda_game/wiki/Issues-During-Development)
 
 [General Discussion](https://github.com/uoa-cs302/2019-Java-Group14/wiki/General-Discussion)
 
