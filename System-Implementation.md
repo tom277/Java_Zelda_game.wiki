@@ -6,7 +6,7 @@ Classes were used to implement most in-game components, and were made in a way t
 
 One particular example of OOP design is the Tangible class hierarchy. Every component in the game is a tangible because each of them has some commonalities. This hierarchy can be seen in the image below. Please note some Object sub-classes have been omitted for simplicity. 
 
-[![Alt Description](https://github.com/uoa-cs302/2019-Java-Group14/blob/master/Wiki/Untitled%20Diagram%20(1).png)](https://github.com/uoa-cs302/2019-Java-Group14/blob/master/Wiki/Untitled%20Diagram%20(1).png)
+[![Alt Description](https://github.com/tom277/Java_Zelda_game/blob/master/Wiki/Untitled%20Diagram%20(1).png)](https://github.com/uoa-cs302/2019-Java-Group14/blob/master/Wiki/Untitled%20Diagram%20(1).png)
 
 
-The software architecture was made to be MVC compliant, read more on this on the [software architecture page.](https://github.com/uoa-cs302/2019-Java-Group14/wiki/Software-Architecture)
+The software architecture was made to be MVC compliant, read more on this on the [software architecture page.](https://github.com/tom277/Java_Zelda_game/wiki/Software-Architecture)
